@@ -16,5 +16,8 @@ I am a cybersecurity graduate focused on defensive and offensive security and ai
 ## Skills
 Networking, Wireshark, Kali Linux, Windows, Python, Nmap, Metasploit Framework
 
+## Frameworks and Concepts
+Cyber Kill Chain, MITRE ATT&CK, Incident Response Lifecycle
+
 ## Get in touch
 LinkedIn: [https://www.linkedin.com/in/christopher-barberton/] | Email: [csbarberton@gmail.com]
