@@ -1,16 +1,20 @@
-## Hi there 👋
+ Hi, I'm Christopher 👋
 
-<!--
-**CB-Py/CB-Py** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a cybersecurity graduate focused on defensive and offensive security and aiming for a SOC analyst role.
 
-Here are some ideas to get you started:
+## About me
+- Recently completed my cybersecurity degree at Eduvos
+- CompTIA A+ and Network+ certified
+- Currently studying for Security+
+- Researched how AI can be used to assist the  penetration testing processes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- Building a home SOC lab with Wazuh, Windows and Linux VMs
+- TryHackMe SOC Level 1 path
+- Practising alert triage and packet analysis with Wireshark
+
+## Skills
+Networking, Wireshark, Kali Linux, Windows, Python, Nmap, Metasploit Framework
+
+## Get in touch
+LinkedIn: [https://www.linkedin.com/in/christopher-barberton/] | Email: [csbarberton@gmail.com]
